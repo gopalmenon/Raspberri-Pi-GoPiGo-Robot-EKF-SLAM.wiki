@@ -4,7 +4,7 @@ Welcome to the Raspberri-Pi-GoPiGo-Robot-EKF-SLAM wiki!
 
 [Project Presentation ](https://www.dropbox.com/s/l3jo6e1lqe6zzxn/CS%206600%20Project%20Presentation.pdf?dl=0)
 
-**Project Milestones and status as of 10/23/15**
+**Project Milestones and status as of 10/24/15**
 
 Purchase robot and assemble it – done 
 
