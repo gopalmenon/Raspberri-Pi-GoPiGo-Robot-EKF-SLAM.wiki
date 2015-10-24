@@ -10,7 +10,7 @@ Purchase robot and assemble it – done
 
 Compute movement uncertainty - looking for accurate tool to measure distance and angles. Sears has a promising tool. 
 
-Issue robot movement commands and measure actual  movement - all commands except encoder movement tested 
+Issue robot movement commands and measure actual  movement - all commands tested 
 and verified to work. Actual vs Expected measurements not done. 
 
 Repeat multiple times and compute covariance matrix - not done 
