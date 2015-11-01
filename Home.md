@@ -4,7 +4,7 @@ Welcome to the Raspberri-Pi-GoPiGo-Robot-EKF-SLAM wiki!
 
 [Project Presentation ](https://www.dropbox.com/s/l3jo6e1lqe6zzxn/CS%206600%20Project%20Presentation.pdf?dl=0)
 
-**Project Milestones and status as of 10/24/15**
+**Project Milestones and status as of 11/01/15**
 
 Purchase robot and assemble it – done 
 
@@ -27,6 +27,6 @@ Choose python math library for doing matrix operations - done. Using Numpy.
 
 Choose algorithm for associating observed landmarks to known ones - using Spikes. Evaluated RANSAC and decided not to implement it first time around. 
 
-Code robot coastal navigation - not done
+Code robot coastal navigation - done
 
 Code EKF SLAM - not done
