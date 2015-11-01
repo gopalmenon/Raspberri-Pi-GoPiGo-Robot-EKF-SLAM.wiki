@@ -25,7 +25,7 @@ Install software to program on robot from laptop - done. Using VNC client.
 
 Choose python math library for doing matrix operations - done. Using Numpy. 
 
-Choose algorithm for associating observed landmarks to known ones - using Spikes. Evaluated RANSAC and decided not to implement it first time around. 
+Choose algorithm for extracting landmarks - using Spikes. Evaluated RANSAC and decided not to implement it first time around. 
 
 Code robot coastal navigation - done
 
