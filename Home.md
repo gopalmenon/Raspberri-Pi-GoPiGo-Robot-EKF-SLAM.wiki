@@ -9,6 +9,7 @@ Welcome to the Raspberri-Pi-GoPiGo-Robot-EKF-SLAM wiki!
 Purchase robot and assemble it – done 
 
 Compute movement uncertainty - looking for accurate tool to measure distance and angles. Sears has a promising tool. 
+- done. Got a digital protractor on 11/13/15
 
 Issue robot movement commands and measure actual  movement - all commands tested 
 and verified to work. Actual vs Expected measurements not done. 
