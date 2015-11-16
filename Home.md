@@ -8,13 +8,12 @@ Welcome to the Raspberri-Pi-GoPiGo-Robot-EKF-SLAM wiki!
 
 Purchase robot and assemble it – done 
 
-Compute movement uncertainty - looking for accurate tool to measure distance and angles. Sears has a promising tool. 
-- done. Got a digital protractor on 11/13/15
+Compute movement uncertainty - looking for accurate tool to measure distance and angles. Sears has a promising tool. - done. Got a digital protractor on 11/13/15
 
 Issue robot movement commands and measure actual  movement - all commands tested 
-and verified to work. Actual vs Expected measurements not done. 
+and verified to work. Actual vs Expected measurements - done 11/15/15. 
 
-Repeat multiple times and compute covariance matrix - not done 
+Repeat multiple times and compute covariance matrix - done 11/15/15. 
 
 Compute sensor uncertainty - not done 
 
@@ -26,7 +25,7 @@ Install software to program on robot from laptop - done. Using VNC client.
 
 Choose python math library for doing matrix operations - done. Using Numpy. 
 
-Choose algorithm for extracting landmarks - using Spikes. Evaluated RANSAC and decided not to implement it first time around. 
+Choose algorithm for extracting landmarks - Done. Using Spikes. Evaluated RANSAC and decided not to implement it first time around. 
 
 Code robot coastal navigation - done
 
