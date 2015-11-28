@@ -4,7 +4,7 @@ Welcome to the Raspberri-Pi-GoPiGo-Robot-EKF-SLAM wiki!
 
 [Project Presentation ](https://www.dropbox.com/s/l3jo6e1lqe6zzxn/CS%206600%20Project%20Presentation.pdf?dl=0)
 
-**Project Milestones and status as of 11/15/15**
+**Project Milestones and status as of 11/28/15**
 
 Purchase robot and assemble it – done 
 
@@ -15,11 +15,11 @@ and verified to work. Actual vs Expected measurements - done 11/15/15.
 
 Repeat multiple times and compute covariance matrix - done 11/15/15. 
 
-Compute sensor uncertainty - not done 
+Compute sensor uncertainty - done 11/28/15 
 
-Measure distance to obstacles and compare with actual  distance - not done
+Measure distance to obstacles and compare with actual  distance - done 11/28/15 
 
-Repeat multiple times and compute covariance matrix - not done
+Repeat multiple times and compute covariance matrix - done 11/28/15 
 
 Install software to program on robot from laptop - done. Using VNC client. 
 
