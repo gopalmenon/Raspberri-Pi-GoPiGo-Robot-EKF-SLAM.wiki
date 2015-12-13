@@ -30,5 +30,3 @@ Choose algorithm for extracting landmarks - Done. Using Spikes. Evaluated RANSAC
 Code robot coastal navigation - done
 
 Code EKF SLAM - not done
-
-numpy.pad(matrixArray, ((0, 0),(0,columnsToAdd)), 'constant', constant_values=(whatToAdd))
